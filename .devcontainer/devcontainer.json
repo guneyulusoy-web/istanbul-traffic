@@ -1,0 +1,16 @@
+{
+  "name": "Startup Dev Container",
+  "build": { "dockerfile": "Dockerfile" },
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "extensions": [
+    "ritwickdey.LiveServer",
+    "ms-python.python",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint"
+  ],
+  "postCreateCommand": "echo 'Dev container ready' && if [ -f package.json ]; then npm install; fi",
+  "forwardPorts": [3000, 8000, 5173, 8080],
+  "remoteUser": "vscode"
+}
